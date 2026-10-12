@@ -23,8 +23,10 @@ const importantProjects: ProjectType[] = PROJECTS.slice(0, 2);
     newTab={false}
     class="flex items-center gap-2 font-mono font-semibold"
   >
-    {t.projects.buttons.more}
-    <span class="sr-only">{t.projects.title}</span>
+    <span>
+      {t.projects.buttons.more}
+      <span class="sr-only">{t.projects.title}</span>
+    </span>
     <TriangleIcon size={12} class="rotate-90" />
   </Link>
 
