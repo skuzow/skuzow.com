@@ -2,12 +2,18 @@ import type { ImageMetadata } from 'astro';
 
 import { TECHNOLOGIES, type Technology } from '@/constants/technologies';
 
+import skuzLinkImage from '@/images/projects/skuz-link.webp';
 import quizImage from '@/images/projects/quiz.webp';
 import alistImage from '@/images/projects/alist.webp';
 import quizAiImage from '@/images/projects/quiz-ai.webp';
 import disneylandResortImage from '@/images/projects/disneyland-resort.webp';
 
-export type ProjectId = 'quiz' | 'alist' | 'quizAi' | 'disneylandResort';
+export type ProjectId =
+  | 'skuzLink'
+  | 'quiz'
+  | 'alist'
+  | 'quizAi'
+  | 'disneylandResort';
 
 export interface Project {
   id: ProjectId;
@@ -18,6 +24,13 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'skuzLink',
+    image: skuzLinkImage,
+    technologies: [TECHNOLOGIES.nuxt, TECHNOLOGIES.vue],
+    repository: 'https://github.com/skuzow/skuz.link',
+    website: 'https://skuz.link'
+  },
   {
     id: 'quiz',
     image: quizImage,
