@@ -52,10 +52,6 @@ export default {
       quizAi: {
         title: 'Quiz AI',
         description: 'API Quiz AI.'
-      },
-      disneylandResort: {
-        title: 'DisneyLand Resort',
-        description: 'Promotional website.'
       }
     }
   },
