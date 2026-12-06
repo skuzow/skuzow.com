@@ -37,6 +37,10 @@ export default {
       backHome: 'back home'
     },
     items: {
+      skuzLink: {
+        title: 'skuz.link',
+        description: 'Simple, fast and reliable URL shortener.'
+      },
       quiz: {
         title: 'Quiz',
         description: 'Test exams website with AI creation.'
@@ -48,10 +52,6 @@ export default {
       quizAi: {
         title: 'Quiz AI',
         description: 'API Quiz AI.'
-      },
-      disneylandResort: {
-        title: 'DisneyLand Resort',
-        description: 'Promotional website.'
       }
     }
   },
