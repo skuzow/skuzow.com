@@ -4,10 +4,11 @@ import { TECHNOLOGIES, type Technology } from '@/constants/technologies';
 
 import skuzLinkImage from '@/images/projects/skuz-link.webp';
 import quizImage from '@/images/projects/quiz.webp';
+import calendarImage from '@/images/projects/calendar.webp';
 import alistImage from '@/images/projects/alist.webp';
 import quizAiImage from '@/images/projects/quiz-ai.webp';
 
-export type ProjectId = 'skuzLink' | 'quiz' | 'alist' | 'quizAi';
+export type ProjectId = 'skuzLink' | 'quiz' | 'calendar' | 'alist' | 'quizAi';
 
 export interface Project {
   id: ProjectId;
@@ -31,6 +32,13 @@ export const PROJECTS: Project[] = [
     technologies: [TECHNOLOGIES.nuxt, TECHNOLOGIES.vue],
     repository: 'https://github.com/skuzow/quiz',
     website: 'https://quiz.skuzow.com'
+  },
+  {
+    id: 'calendar',
+    image: calendarImage,
+    technologies: [TECHNOLOGIES.astro],
+    repository: 'https://github.com/skuzow/calendar',
+    website: 'https://calendar.skuzow.com'
   },
   {
     id: 'alist',
