@@ -3,7 +3,6 @@ import NuxtIcon from '@/components/icons/technologies/NuxtIcon.astro';
 import VueIcon from '@/components/icons/technologies/VueIcon.astro';
 import AngularIcon from '@/components/icons/technologies/AngularIcon.astro';
 import PhpIcon from '@/components/icons/technologies/PhpIcon.astro';
-import HonoIcon from '@/components/icons/technologies/HonoIcon.astro';
 import NestIcon from '@/components/icons/technologies/NestIcon.astro';
 import LoopbackIcon from '@/components/icons/technologies/LoopbackIcon.astro';
 import NETIcon from '@/components/icons/technologies/NETIcon.astro';
@@ -44,11 +43,6 @@ export const TECHNOLOGIES = {
     icon: PhpIcon,
     title: 'PHP',
     website: 'https://php.net'
-  },
-  hono: {
-    icon: HonoIcon,
-    title: 'Hono',
-    website: 'https://hono.dev'
   },
   nest: {
     icon: NestIcon,

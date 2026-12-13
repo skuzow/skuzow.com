@@ -52,10 +52,6 @@ export default {
       alist: {
         title: 'Alist',
         description: 'Top based social network.'
-      },
-      quizAi: {
-        title: 'Quiz AI',
-        description: 'API Quiz AI.'
       }
     }
   },

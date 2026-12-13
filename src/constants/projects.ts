@@ -6,9 +6,8 @@ import skuzLinkImage from '@/images/projects/skuz-link.webp';
 import quizImage from '@/images/projects/quiz.webp';
 import calendarImage from '@/images/projects/calendar.webp';
 import alistImage from '@/images/projects/alist.webp';
-import quizAiImage from '@/images/projects/quiz-ai.webp';
 
-export type ProjectId = 'skuzLink' | 'quiz' | 'calendar' | 'alist' | 'quizAi';
+export type ProjectId = 'skuzLink' | 'quiz' | 'calendar' | 'alist';
 
 export interface Project {
   id: ProjectId;
@@ -45,12 +44,5 @@ export const PROJECTS: Project[] = [
     image: alistImage,
     technologies: [TECHNOLOGIES.angular, TECHNOLOGIES.spring],
     repository: 'https://github.com/CodeURJC-DAW-2022-23/webapp1'
-  },
-  {
-    id: 'quizAi',
-    image: quizAiImage,
-    technologies: [TECHNOLOGIES.hono],
-    repository: 'https://github.com/skuzow/quiz-ai',
-    website: 'https://quiz-ai.skuzow.net'
   }
 ];

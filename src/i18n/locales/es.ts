@@ -53,10 +53,6 @@ export default {
       alist: {
         title: 'Alist',
         description: 'Red social basada en rankings.'
-      },
-      quizAi: {
-        title: 'Quiz AI',
-        description: 'API Quiz AI.'
       }
     }
   },
