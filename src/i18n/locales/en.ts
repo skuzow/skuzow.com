@@ -45,13 +45,13 @@ export default {
         title: 'Quiz',
         description: 'Test exams website with AI creation.'
       },
+      calendar: {
+        title: 'Calendar',
+        description: 'Straightforward month calendar notes export.'
+      },
       alist: {
         title: 'Alist',
         description: 'Top based social network.'
-      },
-      quizAi: {
-        title: 'Quiz AI',
-        description: 'API Quiz AI.'
       }
     }
   },

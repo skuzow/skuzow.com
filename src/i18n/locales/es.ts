@@ -46,13 +46,13 @@ export default {
         title: 'Quiz',
         description: 'Web de exámenes tipo test con creación por IA.'
       },
+      calendar: {
+        title: 'Calendar',
+        description: 'Exportación sencilla de notas en calendario mensual.'
+      },
       alist: {
         title: 'Alist',
         description: 'Red social basada en rankings.'
-      },
-      quizAi: {
-        title: 'Quiz AI',
-        description: 'API Quiz AI.'
       }
     }
   },
